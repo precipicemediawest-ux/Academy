@@ -1,0 +1,323 @@
+1
+00:00:00,507 --> 00:00:04,855
+Just one percent of America's public roads carries about a quarter of all its driving.
+
+2
+00:00:05,433 --> 00:00:14,012
+Those are the Interstates: around 49,000 miles of freeway, built so you almost never have to stop, except, you know, for traffic.
+
+3
+00:00:14,512 --> 00:00:16,565
+And every single sign is hiding a code.
+
+4
+00:00:17,201 --> 00:00:18,604
+Okay, here's how you crack it.
+
+5
+00:00:19,259 --> 00:00:21,066
+Odd numbers run north and south.
+
+6
+00:00:21,735 --> 00:00:23,597
+Even numbers run east and west.
+
+7
+00:00:23,843 --> 00:00:25,963
+And the numbers climb as you cross the map.
+
+8
+00:00:26,492 --> 00:00:28,008
+I-5 hugs the Pacific.
+
+9
+00:00:28,253 --> 00:00:30,195
+I-95 hugs the Atlantic.
+
+10
+00:00:30,626 --> 00:00:35,170
+I-10 cruises across the South, and I-90 takes the chilly route up north.
+
+11
+00:00:35,818 --> 00:00:38,006
+Three digits means it's a helper road.
+
+12
+00:00:38,021 --> 00:00:41,726
+If the first digit's even, it's usually a loop, swinging you around a city.
+
+13
+00:00:42,260 --> 00:00:45,424
+If it's odd, it's usually a spur, taking you straight into one.
+
+14
+00:00:45,997 --> 00:00:49,555
+Oh, and don't bother looking for I-50, because there isn't one.
+
+15
+00:00:50,043 --> 00:00:56,010
+The numbering is a mirror image of the older US highways, so the two sets of numbers stay far apart.
+
+16
+00:00:56,226 --> 00:01:00,986
+But in the middle they'd bump right into each other, and US 50 had already called dibs.
+
+17
+00:01:01,574 --> 00:01:03,758
+Now, part of this story starts in the mud.
+
+18
+00:01:04,234 --> 00:01:09,167
+In 1919, the Army sent a convoy of trucks from Washington, DC to San Francisco.
+
+19
+00:01:09,770 --> 00:01:13,492
+It took two months, at about six miles an hour, which is basically a jog.
+
+20
+00:01:14,053 --> 00:01:14,879
+Trucks sank.
+
+21
+00:01:15,378 --> 00:01:16,850
+Wooden bridges broke under them.
+
+22
+00:01:17,089 --> 00:01:20,398
+And along for the ride was a young officer named Dwight Eisenhower.
+
+23
+00:01:21,026 --> 00:01:26,037
+Decades later, in Germany, he saw the autobahn: wide, smooth, and wonderfully free of mud.
+
+24
+00:01:26,639 --> 00:01:31,119
+So in 1956, as president, he signed the law that paid for America's version.
+
+25
+00:01:31,691 --> 00:01:36,996
+41,000 miles, with Washington covering ninety percent, mostly through a tax on fuel.
+
+26
+00:01:37,911 --> 00:01:40,373
+The first estimate was 27 billion dollars.
+
+27
+00:01:40,739 --> 00:01:43,869
+The final one was, uh, 129 billion.
+
+28
+00:01:44,504 --> 00:01:46,188
+So what do you get for all that money?
+
+29
+00:01:46,755 --> 00:01:47,556
+Look closely.
+
+30
+00:01:48,043 --> 00:01:50,484
+Each lane is a roomy twelve feet wide.
+
+31
+00:01:50,945 --> 00:01:55,319
+The right shoulder is at least ten, so a broken-down car can get out of the way.
+
+32
+00:01:55,922 --> 00:02:00,359
+Curves are wide, and gently tilted, so the road actually helps you turn.
+
+33
+00:02:00,878 --> 00:02:04,279
+And traffic going the other way is kept well apart, thank goodness.
+
+34
+00:02:04,876 --> 00:02:08,995
+Those grooves that growl at you when you drift are called rumble strips.
+
+35
+00:02:09,404 --> 00:02:16,134
+On freeways, they've cut run-off-the-road crashes by about a third, which is pretty great for a bunch of little dents.
+
+36
+00:02:16,843 --> 00:02:21,556
+Mile for mile, Interstates see about half the deaths of American roads overall.
+
+37
+00:02:22,197 --> 00:02:25,758
+And no, one mile in five isn't straight so that planes can land.
+
+38
+00:02:26,522 --> 00:02:28,047
+Fun story, total myth.
+
+39
+00:02:28,727 --> 00:02:30,299
+No law ever required it.
+
+40
+00:02:30,947 --> 00:02:33,941
+Now for the tricky part: the spot where two freeways meet.
+
+41
+00:02:34,412 --> 00:02:37,931
+Nobody can stop, so every path has to cross without touching.
+
+42
+00:02:38,474 --> 00:02:43,483
+The cloverleaf pulls it off with two levels and four loops, and honestly, it's kind of pretty.
+
+43
+00:02:43,924 --> 00:02:44,845
+But there's a catch.
+
+44
+00:02:45,226 --> 00:02:50,823
+Cars getting on and cars getting off have to swap places, all in the same short strip of road.
+
+45
+00:02:51,166 --> 00:02:54,190
+Engineers call it weaving, and it jams fast.
+
+46
+00:02:54,761 --> 00:02:56,897
+So busy junctions went up, literally.
+
+47
+00:02:57,535 --> 00:03:01,937
+In 1953, the first four-level stack fully opened in Los Angeles.
+
+48
+00:03:02,386 --> 00:03:03,195
+No loops.
+
+49
+00:03:03,398 --> 00:03:04,181
+No weaving.
+
+50
+00:03:04,590 --> 00:03:07,117
+Just bridges, on top of bridges, on top of bridges.
+
+51
+00:03:07,701 --> 00:03:12,296
+But here's the weird part: even a perfect road can jam for no reason at all.
+
+52
+00:03:13,097 --> 00:03:21,776
+In a 2008 study, researchers in Japan put 22 cars on a circular track, and asked everyone to just drive, at about 19 miles an hour.
+
+53
+00:03:22,244 --> 00:03:23,040
+No lights.
+
+54
+00:03:23,371 --> 00:03:24,234
+No crashes.
+
+55
+00:03:24,852 --> 00:03:29,167
+But tiny wobbles grew, and grew, until some cars had to stop completely.
+
+56
+00:03:29,793 --> 00:03:31,349
+And watch the jam itself.
+
+57
+00:03:31,864 --> 00:03:35,421
+It rolls backward, against the traffic, at about 12 miles an hour.
+
+58
+00:03:35,869 --> 00:03:41,698
+So you can crawl through a jam like this, finally reach the front, and find absolutely nothing there.
+
+59
+00:03:42,232 --> 00:03:43,400
+So, leave a gap.
+
+60
+00:03:43,882 --> 00:03:47,974
+Smooth driving soaks up the wave, and you get to feel a little bit like a hero.
+
+61
+00:03:48,664 --> 00:03:54,227
+In a later experiment, one computer-controlled car was enough to calm around twenty human drivers.
+
+62
+00:03:54,765 --> 00:03:56,865
+Okay, then why not just add more lanes?
+
+63
+00:03:57,355 --> 00:03:58,384
+Well, Houston tried.
+
+64
+00:03:59,158 --> 00:04:07,851
+The Katy Freeway grew to as many as 26 lanes, yes, 26, counting the side roads, for about 2.8 billion dollars.
+
+65
+00:04:08,536 --> 00:04:09,875
+And the traffic came right back.
+
+66
+00:04:10,464 --> 00:04:15,301
+Between 2011 and 2014, one afternoon drive got more than fifty percent longer.
+
+67
+00:04:15,946 --> 00:04:19,314
+Economists found the same pattern across US cities.
+
+68
+00:04:19,722 --> 00:04:23,319
+Add more freeway, and driving grows by about the same amount.
+
+69
+00:04:23,822 --> 00:04:25,396
+Build it, and they will drive.
+
+70
+00:04:26,080 --> 00:04:27,160
+There was another price.
+
+71
+00:04:27,527 --> 00:04:32,445
+Many freeways were cut straight through cities, often through Black and lower-income neighborhoods.
+
+72
+00:04:32,802 --> 00:04:33,579
+In St.
+
+73
+00:04:33,850 --> 00:04:36,172
+Paul, Interstate 94 went through the middle of Rondo.
+
+74
+00:04:36,691 --> 00:04:40,415
+Hundreds of homes were torn down, and about 300 businesses were lost.
+
+75
+00:04:40,950 --> 00:04:43,703
+Across the country, more than a million people were displaced.
+
+76
+00:04:44,299 --> 00:04:46,200
+Some cities are now undoing it.
+
+77
+00:04:46,682 --> 00:04:52,221
+Rochester, New York filled in part of its sunken freeway, and put streets and homes back on top.
+
+78
+00:04:52,839 --> 00:04:55,005
+And that original plan took a while to finish.
+
+79
+00:04:55,909 --> 00:05:02,781
+The last gap in Interstate 95 wasn't connected until 2018, sixty-two years after the law was signed.
+
+80
+00:05:03,610 --> 00:05:06,103
+So next time you merge, take a peek at the number.
+
+81
+00:05:06,554 --> 00:05:07,590
+Now you can read the map.
